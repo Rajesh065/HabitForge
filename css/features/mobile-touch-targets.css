@@ -1,0 +1,11 @@
+﻿/* Comfortable touch targets */
+@media (pointer: coarse) {
+  .btn, .nav-item, .sidebar-toggle, .modal-close,
+  .habit-check, .mood-btn {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .nav-item {
+    padding-block: 0.75rem;
+  }
+}
