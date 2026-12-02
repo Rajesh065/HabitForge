@@ -1,0 +1,17 @@
+﻿/* Consistent native form validation feedback */
+input:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown),
+select:invalid {
+  border-color: var(--danger);
+}
+input:focus-visible:invalid,
+textarea:focus-visible:invalid,
+select:focus-visible:invalid {
+  outline: 2px solid var(--danger);
+  outline-offset: 2px;
+}
+input:required,
+textarea:required,
+select:required {
+  scroll-margin-block: 1rem;
+}
