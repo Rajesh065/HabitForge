@@ -1,0 +1,15 @@
+﻿/* AI insights responsive layout */
+#fullInsights {
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+}
+#fullInsights > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  #fullInsights {
+    padding-inline: 0.25rem;
+  }
+}
