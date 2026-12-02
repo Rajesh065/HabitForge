@@ -1,0 +1,18 @@
+﻿/* Settings form accessibility */
+#settingsForm label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+#settingsForm input:focus-visible,
+#settingsForm select:focus-visible,
+#settingsForm textarea:focus-visible,
+#settingsForm button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+#settingsForm input,
+#settingsForm select,
+#settingsForm textarea {
+  max-width: 100%;
+}
