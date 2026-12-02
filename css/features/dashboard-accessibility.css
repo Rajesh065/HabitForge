@@ -1,0 +1,8 @@
+﻿/* Dashboard keyboard accessibility */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+button, a, input, select, textarea {
+  -webkit-tap-highlight-color: transparent;
+}
