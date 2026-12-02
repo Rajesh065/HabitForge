@@ -1,0 +1,14 @@
+﻿/* Journal reading experience */
+#journalList {
+  max-width: 850px;
+  margin-inline: auto;
+}
+#journalList .journal-entry {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+#entryText {
+  min-height: 130px;
+  resize: vertical;
+  line-height: 1.65;
+}
