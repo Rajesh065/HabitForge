@@ -1,0 +1,23 @@
+﻿/* Print-friendly progress reports */
+@media print {
+  .sidebar, .topbar-right, .sidebar-toggle {
+    display: none !important;
+  }
+  .main-content {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+  body {
+    background: #fff !important;
+    color: #111 !important;
+  }
+  .card, .stat-card {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+  }
+  .page-title, .stat-value, .card-header h2 {
+    color: #111 !important;
+  }
+}
